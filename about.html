@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story & Ethos – BrewVerse Luxury Coffee</title>
+  <meta name="description" content="Discover the origins of BrewVerse. From high-altitude volcanic soils in Ethiopia to world-class artisan roasting and ethical farm partnerships.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar scrolled">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo"><i class="fa-solid fa-mug-hot"></i><span>BrewVerse</span></a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link active">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reservation.html" class="nav-link">Reservation</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="cart-trigger-btn" id="cart-trigger" aria-label="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cart-badge">1</span></button>
+        <a href="reservation.html" class="btn-primary"><span>Book Table</span><i class="fa-solid fa-arrow-right"></i></a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section style="padding: 140px 0 60px 0; background: linear-gradient(180deg, var(--bg-dark-accent), var(--bg-primary)); text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">Heritage & Philosophy</span>
+      <h1 class="section-title" style="font-size: 3.2rem;">The BrewVerse Chronicle</h1>
+      <p class="section-description" style="max-width: 650px; margin: 0 auto;">Combining centuries-old coffee heritage with modern culinary alchemy.</p>
+    </div>
+  </section>
+
+  <!-- Story Timeline Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image-wrap">
+          <img src="assets/images/cafe_interior.png" alt="BrewVerse Roastery Lounge" class="story-image">
+        </div>
+        <div>
+          <span class="section-subtitle">Origin Story</span>
+          <h2 class="section-title">Founded On Pursuit of Perfection</h2>
+          <p class="section-description" style="margin-bottom: 20px;">
+            In 2018, BrewVerse set out to eliminate the boundary between high-end culinary arts and daily coffee culture. We believe great coffee is not merely a beverage—it is a sensory ritual.
+          </p>
+          <p class="section-description">
+            Every batch of green coffee beans imported into our roastery is hand-sorted and roasted using precision thermal logging to maintain delicate origin terpene profiles.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability Metrics Grid -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Impact & Ethos</span>
+        <h2 class="section-title">Our Commitment To The Earth</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="glass-card feature-box">
+          <div class="feature-box-icon"><i class="fa-solid fa-earth-americas"></i></div>
+          <h3 class="feature-box-title">Direct Farmer Equity</h3>
+          <p class="feature-box-desc">Paying up to 40% above Fair Trade baselines directly to agricultural cooperatives.</p>
+        </div>
+
+        <div class="glass-card feature-box">
+          <div class="feature-box-icon"><i class="fa-solid fa-recycle"></i></div>
+          <h3 class="feature-box-title">100% Compostable</h3>
+          <p class="feature-box-desc">Plant-based bio-laminate bags and takeaway cups designed for zero landfill footprint.</p>
+        </div>
+
+        <div class="glass-card feature-box">
+          <div class="feature-box-icon"><i class="fa-solid fa-sun"></i></div>
+          <h3 class="feature-box-title">Solar Powered Roasting</h3>
+          <p class="feature-box-desc">Our flagship roasting facility operates on 100% renewable solar energy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Coffee Order</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items-body" id="cart-items-body"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total:</span><span id="cart-total">$0.00</span></div>
+      <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="alert('Checkout!')">Checkout Order</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrewVerse Coffee Roasters. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

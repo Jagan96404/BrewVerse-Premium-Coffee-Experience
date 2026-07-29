@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Location – BrewVerse Luxury Coffee</title>
+  <meta name="description" content="Get in touch with BrewVerse. View our opening hours, flagship address, phone contact, and FAQ accordion.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .info-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(200, 161, 101, 0.15);
+      color: var(--color-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+    .faq-item {
+      margin-bottom: 16px;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 18px 24px;
+      background: var(--bg-card);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border-color);
+    }
+    .faq-answer {
+      padding: 0 24px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+    .faq-item.active .faq-answer {
+      padding: 18px 24px;
+      max-height: 200px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar scrolled">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo"><i class="fa-solid fa-mug-hot"></i><span>BrewVerse</span></a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reservation.html" class="nav-link">Reservation</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="cart-trigger-btn" id="cart-trigger" aria-label="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cart-badge">1</span></button>
+        <a href="reservation.html" class="btn-primary"><span>Book Table</span><i class="fa-solid fa-arrow-right"></i></a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section style="padding: 140px 0 60px 0; background: linear-gradient(180deg, var(--bg-dark-accent), var(--bg-primary)); text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">Get In Touch</span>
+      <h1 class="section-title" style="font-size: 3.2rem;">Location & Inquiries</h1>
+      <p class="section-description" style="max-width: 600px; margin: 0 auto;">Visit our flagship roastery or contact our guest services team.</p>
+    </div>
+  </section>
+
+  <!-- Contact Information & Form -->
+  <section class="section-padding" style="padding-top: 20px;">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div>
+          <h2 class="section-title" style="font-size: 2rem; margin-bottom: 24px;">Flagship Roastery Lounge</h2>
+          
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4 style="font-size: 1.1rem; font-family: var(--font-serif);">Address</h4>
+              <p style="color: var(--text-secondary);">450 Fifth Avenue, Suite 1200, New York, NY 10018</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4 style="font-size: 1.1rem; font-family: var(--font-serif);">Opening Hours</h4>
+              <p style="color: var(--text-secondary);">Monday – Friday: 07:00 AM – 08:00 PM</p>
+              <p style="color: var(--text-secondary);">Saturday – Sunday: 08:00 AM – 09:00 PM</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4 style="font-size: 1.1rem; font-family: var(--font-serif);">Phone & Email</h4>
+              <p style="color: var(--text-secondary);">+1 (212) 555-0199</p>
+              <p style="color: var(--text-secondary);">concierge@brewverse.coffee</p>
+            </div>
+          </div>
+
+          <!-- Interactive Google Map Frame -->
+          <div style="border-radius: var(--radius-md); overflow: hidden; height: 260px; border: 1px solid var(--border-color-gold); margin-top: 30px;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.217709325983!2d-73.98513068459371!3d40.75318217932734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2s5th%20Ave%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1689000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; filter: contrast(1.1);" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <!-- Contact Form Column -->
+        <div class="glass-card" style="padding: 40px;">
+          <h3 style="font-size: 1.6rem; font-family: var(--font-serif); margin-bottom: 20px;">Send Us A Message</h3>
+          <form onsubmit="event.preventDefault(); alert('Message sent! Our concierge team will reply within 2 hours.'); this.reset();">
+            <div style="margin-bottom: 16px;">
+              <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Your Name</label>
+              <input type="text" required style="width: 100%; padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color-gold); background: var(--bg-card); color: var(--text-primary);">
+            </div>
+            <div style="margin-bottom: 16px;">
+              <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Your Email</label>
+              <input type="email" required style="width: 100%; padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color-gold); background: var(--bg-card); color: var(--text-primary);">
+            </div>
+            <div style="margin-bottom: 24px;">
+              <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Message</label>
+              <textarea rows="5" required style="width: 100%; padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color-gold); background: var(--bg-card); color: var(--text-primary);"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container" style="max-width: 850px;">
+      <div class="section-header">
+        <span class="section-subtitle">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question"><span>Where are your coffee beans sourced?</span><i class="fa-solid fa-chevron-down"></i></div>
+        <div class="faq-answer">We source exclusively Grade 1 specialty Arabica beans directly from high-altitude estates in Yirgacheffe (Ethiopia), Huila (Colombia), and Boquete (Panama).</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question"><span>How does the coffee subscription work?</span><i class="fa-solid fa-chevron-down"></i></div>
+        <div class="faq-answer">Subscriptions are delivered weekly or monthly. You can pause, modify bean selection, or cancel at any time with zero commitment.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question"><span>Do you offer vegan milk options?</span><i class="fa-solid fa-chevron-down"></i></div>
+        <div class="faq-answer">Yes! We offer organic barista-grade Oat Milk, Almond Milk, and Coconut Milk with no extra charge.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Coffee Order</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items-body" id="cart-items-body"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total:</span><span id="cart-total">$0.00</span></div>
+      <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="alert('Checkout!')">Checkout Order</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrewVerse Coffee Roasters. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(item => {
+      item.addEventListener('click', () => {
+        const parent = item.parentElement;
+        parent.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>

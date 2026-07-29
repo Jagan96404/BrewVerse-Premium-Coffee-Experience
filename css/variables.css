@@ -1,0 +1,80 @@
+/* BrewVerse Design System & Variable Tokens */
+:root {
+  /* Brand Color Palette */
+  --color-espresso: #3E2723;
+  --color-coffee-brown: #6F4E37;
+  --color-cream: #F8F4EC;
+  --color-gold: #C8A165;
+  --color-gold-light: #E5C388;
+  --color-gold-dark: #9A7432;
+  --color-charcoal: #1A1A1A;
+  --color-white: #FFFFFF;
+  --color-accent-amber: #D4AF37;
+  --color-roasted-dark: #120D0A;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Theme Defaults (Light Theme) */
+  --bg-primary: #F8F4EC;
+  --bg-secondary: #FFFDF9;
+  --bg-surface: rgba(255, 255, 255, 0.75);
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAF7F2;
+  --bg-dark-accent: #1F1512;
+  
+  --text-primary: #1A1A1A;
+  --text-secondary: #5A504B;
+  --text-muted: #8C8078;
+  --text-gold: #C8A165;
+  --text-on-dark: #F8F4EC;
+  
+  --border-color: rgba(111, 78, 55, 0.15);
+  --border-color-gold: rgba(200, 161, 101, 0.3);
+  --shadow-sm: 0 4px 12px rgba(62, 39, 35, 0.05);
+  --shadow-md: 0 10px 30px rgba(62, 39, 35, 0.08);
+  --shadow-lg: 0 20px 40px rgba(31, 21, 18, 0.12);
+  --shadow-gold: 0 10px 25px rgba(200, 161, 101, 0.25);
+  
+  --glass-bg: rgba(248, 244, 236, 0.7);
+  --glass-border: rgba(200, 161, 101, 0.25);
+  --glass-blur: blur(16px);
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  --navbar-height: 84px;
+}
+
+/* Dark Theme Overrides */
+[data-theme="dark"] {
+  --bg-primary: #0F0B09;
+  --bg-secondary: #17110E;
+  --bg-surface: rgba(28, 20, 17, 0.8);
+  --bg-card: #1E1612;
+  --bg-card-hover: #261D18;
+  --bg-dark-accent: #0A0706;
+
+  --text-primary: #F8F4EC;
+  --text-secondary: #C8BFB8;
+  --text-muted: #8E837B;
+  --text-gold: #E5C388;
+  --text-on-dark: #F8F4EC;
+
+  --border-color: rgba(200, 161, 101, 0.15);
+  --border-color-gold: rgba(200, 161, 101, 0.35);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.7);
+  --shadow-gold: 0 10px 30px rgba(229, 195, 136, 0.15);
+
+  --glass-bg: rgba(23, 17, 14, 0.75);
+  --glass-border: rgba(229, 195, 136, 0.2);
+}

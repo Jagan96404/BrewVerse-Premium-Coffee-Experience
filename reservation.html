@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Reservation – BrewVerse Luxury Coffee</title>
+  <meta name="description" content="Book a table or private tasting lounge session at BrewVerse Coffee Roasters.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .res-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .form-group label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .form-control {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color-gold);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .form-control:focus {
+      border-color: var(--color-gold);
+      box-shadow: 0 0 0 3px rgba(200, 161, 101, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar scrolled">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo"><i class="fa-solid fa-mug-hot"></i><span>BrewVerse</span></a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reservation.html" class="nav-link active">Reservation</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="cart-trigger-btn" id="cart-trigger" aria-label="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cart-badge">1</span></button>
+        <a href="reservation.html" class="btn-primary"><span>Book Table</span><i class="fa-solid fa-arrow-right"></i></a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section style="padding: 140px 0 60px 0; background: linear-gradient(180deg, var(--bg-dark-accent), var(--bg-primary)); text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">Exclusive Seating</span>
+      <h1 class="section-title" style="font-size: 3.2rem;">Reserve Your Experience</h1>
+      <p class="section-description" style="max-width: 600px; margin: 0 auto;">Select your preferred time, date, and seating zone in our luxury coffee lounge.</p>
+    </div>
+  </section>
+
+  <!-- Booking Form Section -->
+  <section class="section-padding" style="padding-top: 20px;">
+    <div class="container" style="max-width: 800px;">
+      <div class="glass-card" style="padding: 48px;">
+        <form id="reservation-form">
+          <div class="res-form-grid" style="margin-bottom: 24px;">
+            <div class="form-group">
+              <label for="res-name"><i class="fa-solid fa-user" style="color: var(--color-gold);"></i> Full Name</label>
+              <input type="text" id="res-name" class="form-control" placeholder="e.g. Alexander Wright" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-email"><i class="fa-solid fa-envelope" style="color: var(--color-gold);"></i> Email Address</label>
+              <input type="email" id="res-email" class="form-control" placeholder="alexander@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-phone"><i class="fa-solid fa-phone" style="color: var(--color-gold);"></i> Contact Number</label>
+              <input type="tel" id="res-phone" class="form-control" placeholder="+1 (555) 019-2834" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-guests"><i class="fa-solid fa-users" style="color: var(--color-gold);"></i> Number of Guests</label>
+              <select id="res-guests" class="form-control" required>
+                <option value="1">1 Guest (Single Bar Counter)</option>
+                <option value="2" selected>2 Guests (Intimate Table)</option>
+                <option value="4">4 Guests (Lounge Booth)</option>
+                <option value="6">6 Guests (VIP Private Tasting Room)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="res-date"><i class="fa-solid fa-calendar" style="color: var(--color-gold);"></i> Date</label>
+              <input type="date" id="res-date" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-time"><i class="fa-solid fa-clock" style="color: var(--color-gold);"></i> Preferred Time</label>
+              <select id="res-time" class="form-control" required>
+                <option value="09:00 AM">09:00 AM - Morning Cupping</option>
+                <option value="11:30 AM">11:30 AM - Midday Espresso</option>
+                <option value="02:30 PM">02:30 PM - Afternoon Lounge</option>
+                <option value="05:00 PM">05:00 PM - Sunset Tasting</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 30px;">
+            <label for="res-notes"><i class="fa-solid fa-comment" style="color: var(--color-gold);"></i> Special Requests / Dietary Preferences</label>
+            <textarea id="res-notes" class="form-control" rows="4" placeholder="Let us know if you have specific bean preferences or seating requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 16px;">
+            <span>Confirm Reservation</span>
+            <i class="fa-solid fa-circle-check"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Confirmation Modal -->
+  <div class="lightbox-modal" id="reservation-modal">
+    <div class="glass-card" style="max-width: 500px; padding: 40px; text-align: center; background: var(--bg-card);">
+      <div style="width: 70px; height: 70px; border-radius: 50%; background: var(--color-gold); color: var(--color-espresso); display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 20px auto;">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h3 style="font-size: 1.8rem; font-family: var(--font-serif); margin-bottom: 12px;">Reservation Confirmed!</h3>
+      <p id="res-summary-text" style="color: var(--text-secondary); margin-bottom: 24px; font-size: 0.95rem;"></p>
+      <button class="btn-primary" id="reservation-modal-close" style="width: 100%; justify-content: center;">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Coffee Order</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items-body" id="cart-items-body"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total:</span><span id="cart-total">$0.00</span></div>
+      <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="alert('Checkout!')">Checkout Order</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrewVerse Coffee Roasters. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reservation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Menu – BrewVerse Luxury Coffee</title>
+  <meta name="description" content="Explore BrewVerse's full artisan menu of specialty espresso, cold brew reserves, matcha lattes, organic teas, and vegan desserts.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .menu-filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .filter-tab {
+      padding: 10px 24px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color-gold);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: all var(--transition-fast);
+      cursor: pointer;
+    }
+    .filter-tab.active,
+    .filter-tab:hover {
+      background: var(--color-gold);
+      color: var(--color-espresso);
+      border-color: var(--color-gold);
+    }
+    .menu-search-wrap {
+      max-width: 500px;
+      margin: 0 auto 36px auto;
+      position: relative;
+    }
+    .menu-search-input {
+      width: 100%;
+      padding: 14px 20px 14px 48px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color-gold);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 1rem;
+      outline: none;
+    }
+    .menu-search-icon {
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--color-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar scrolled">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo">
+        <i class="fa-solid fa-mug-hot"></i>
+        <span>BrewVerse</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link active">Menu</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reservation.html" class="nav-link">Reservation</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="cart-trigger-btn" id="cart-trigger" aria-label="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cart-badge">1</span></button>
+        <a href="reservation.html" class="btn-primary"><span>Book Table</span><i class="fa-solid fa-arrow-right"></i></a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header Banner -->
+  <section style="padding: 140px 0 60px 0; background: linear-gradient(180deg, var(--bg-dark-accent), var(--bg-primary)); text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">Gastronomic Excellence</span>
+      <h1 class="section-title" style="font-size: 3.2rem;">Our Interactive Menu</h1>
+      <p class="section-description" style="max-width: 600px; margin: 0 auto;">Filter by your favorite brew method, dietary preferences, or search items directly.</p>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Content -->
+  <section class="section-padding" style="padding-top: 20px;">
+    <div class="container">
+      
+      <!-- Search Input -->
+      <div class="menu-search-wrap">
+        <i class="fa-solid fa-magnifying-glass menu-search-icon"></i>
+        <input type="text" id="menu-search" class="menu-search-input" placeholder="Search coffee, ingredients, desserts...">
+      </div>
+
+      <!-- Filter Category Tabs -->
+      <div class="menu-filter-bar" id="menu-filter-bar">
+        <button class="filter-tab active" data-category="all">All Items</button>
+        <button class="filter-tab" data-category="hot">Hot Coffee</button>
+        <button class="filter-tab" data-category="cold">Cold Coffee</button>
+        <button class="filter-tab" data-category="tea">Specialty Tea</button>
+        <button class="filter-tab" data-category="desserts">Desserts</button>
+        <button class="filter-tab" data-category="vegan">Vegan Selection</button>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="collection-grid" id="menu-grid">
+        
+        <!-- Item 1 -->
+        <div class="glass-card product-card menu-item-card" data-category="hot" data-name="ethiopian espresso">
+          <div class="product-img-wrap">
+            <img src="assets/images/ethiopian_espresso.png" alt="Ethiopian Espresso" class="product-img">
+            <span class="product-badge-tag">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Ethiopian Espresso</h3>
+              <span class="product-price">$6.50</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-fire-flame-curved"></i> 10 kcal</span>
+              <span><i class="fa-solid fa-seedling"></i> Single Origin</span>
+            </div>
+            <p class="product-desc">Floral jasmine notes, sweet bergamot, and cocoa nib finish.</p>
+            <button class="btn-primary add-to-cart-btn" data-id="ethiopian-espresso" data-name="Ethiopian Espresso" data-price="6.50" data-img="assets/images/ethiopian_espresso.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="glass-card product-card menu-item-card" data-category="cold" data-name="cold brew reserve">
+          <div class="product-img-wrap">
+            <img src="assets/images/cold_brew_reserve.png" alt="Cold Brew Reserve" class="product-img">
+            <span class="product-badge-tag">Signature</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Cold Brew Reserve</h3>
+              <span class="product-price">$7.50</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-snowflake"></i> 25 kcal</span>
+              <span><i class="fa-solid fa-clock"></i> 24h Steep</span>
+            </div>
+            <p class="product-desc">Steeped mountain spring water infused with vanilla bean and citrus peel.</p>
+            <button class="btn-primary add-to-cart-btn" data-id="cold-brew-reserve" data-name="Cold Brew Reserve" data-price="7.50" data-img="assets/images/cold_brew_reserve.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="glass-card product-card menu-item-card" data-category="tea vegan" data-name="matcha latte">
+          <div class="product-img-wrap">
+            <img src="assets/images/cold_brew_reserve.png" alt="Matcha Latte" class="product-img">
+            <span class="product-badge-tag">Vegan</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Uji Matcha Latte</h3>
+              <span class="product-price">$7.00</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-leaf"></i> 110 kcal</span>
+              <span><i class="fa-solid fa-wheat-awn"></i> Oat Milk</span>
+            </div>
+            <p class="product-desc">First harvest ceremonial green tea whisked with silky organic oat milk.</p>
+            <button class="btn-primary add-to-cart-btn" data-id="uji-matcha" data-name="Uji Matcha Latte" data-price="7.00" data-img="assets/images/cold_brew_reserve.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="glass-card product-card menu-item-card" data-category="desserts vegan" data-name="artisan tiramisu">
+          <div class="product-img-wrap">
+            <img src="assets/images/cafe_interior.png" alt="Artisan Tiramisu" class="product-img">
+            <span class="product-badge-tag">Chef Special</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Artisan Tiramisu</h3>
+              <span class="product-price">$8.50</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-cookie"></i> 320 kcal</span>
+              <span><i class="fa-solid fa-gem"></i> House Recipe</span>
+            </div>
+            <p class="product-desc">Savoiardi ladyfingers soaked in BrewVerse espresso & dark rum cream.</p>
+            <button class="btn-primary add-to-cart-btn" data-id="artisan-tiramisu" data-name="Artisan Tiramisu" data-price="8.50" data-img="assets/images/cafe_interior.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Coffee Order</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items-body" id="cart-items-body"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total:</span><span id="cart-total">$0.00</span></div>
+      <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="alert('Checkout Order!')">Checkout Order</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrewVerse Coffee Roasters. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Menu Search & Filter Logic Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('menu-search');
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const cards = document.querySelectorAll('.menu-item-card');
+
+      let currentCategory = 'all';
+
+      filterTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          filterTabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          currentCategory = tab.dataset.category;
+          filterItems();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', filterItems);
+      }
+
+      function filterItems() {
+        const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+        cards.forEach(card => {
+          const categoryMatch = currentCategory === 'all' || card.dataset.category.includes(currentCategory);
+          const nameMatch = card.dataset.name.toLowerCase().includes(query);
+
+          if (categoryMatch && nameMatch) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

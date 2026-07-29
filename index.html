@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrewVerse – Luxury Coffee Experience</title>
+  <meta name="description" content="BrewVerse is a world-class luxury coffee brand offering artisan roasted Arabica beans, immersive café experiences, and bespoke subscriptions.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Swiper.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo" id="header-logo">
+        <i class="fa-solid fa-mug-hot"></i>
+        <span>BrewVerse</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reservation.html" class="nav-link">Reservation</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark and light mode">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <button class="cart-trigger-btn" id="cart-trigger" aria-label="Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">1</span>
+        </button>
+
+        <a href="reservation.html" class="btn-primary" id="nav-reserve-btn">
+          <span>Book Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open mobile navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section" id="hero">
+    <img src="assets/images/hero_bg.png" alt="Luxury BrewVerse Coffee Pour" class="hero-bg-media">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag reveal">
+          <i class="fa-solid fa-gem"></i> Premium Artisan Roastery
+        </div>
+        <h1 class="hero-title reveal">
+          <span>Savor The Extraordinary.</span>
+          <span class="text-gold-shimmer">Elevated Coffee Artistry.</span>
+        </h1>
+        <p class="hero-description reveal">
+          Immerse your senses in single-origin Ethiopian micro-lots, hand-crafted espresso alchemy, and an ambiance crafted for the discerning palate.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="menu.html" class="btn-primary" id="hero-order-btn">
+            <span>Order Now</span>
+            <i class="fa-solid fa-mug-saucer"></i>
+          </a>
+          <a href="menu.html" class="btn-secondary" id="hero-explore-btn">
+            <span>Explore Menu</span>
+            <i class="fa-solid fa-compass"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse-icon">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll To Discover</span>
+    </div>
+  </section>
+
+  <!-- 2. Brand Story Section -->
+  <section class="section-padding" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image-wrap reveal-left">
+          <img src="assets/images/cafe_interior.png" alt="BrewVerse Luxury Lounge" class="story-image">
+          <div class="story-badge-floating">
+            <div class="story-badge-icon">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="story-badge-text">
+              <h4>100% Organic</h4>
+              <p>Ethically Sourced Arabica</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content reveal-right">
+          <span class="section-subtitle">Beyond Coffee</span>
+          <h2 class="section-title">Crafted with Passion. Rooted in Sustainability.</h2>
+          <p class="section-description">
+            BrewVerse was born from an unyielding obsession with perfection. We partner directly with smallholder highland farmers in Ethiopia, Colombia, and Panama, ensuring fair trade practices while acquiring top 1% harvest micro-lots.
+          </p>
+
+          <div class="story-features">
+            <div class="story-feature-item">
+              <i class="fa-solid fa-seedling"></i>
+              <div>
+                <h4>Sustainable Farming</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Shade-grown crops protecting biodiversity.</p>
+              </div>
+            </div>
+            <div class="story-feature-item">
+              <i class="fa-solid fa-fire-burner"></i>
+              <div>
+                <h4>Precision Roasting</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Small-batch thermal profiles for rich aroma.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 36px;">
+            <a href="about.html" class="btn-secondary" id="story-learn-more">
+              <span>Read Full Story</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Signature Collection Section -->
+  <section class="section-padding" id="signature" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Curated Masterpieces</span>
+        <h2 class="section-title">Signature Coffee Collection</h2>
+        <p class="section-description">Explore our flagship roasts and espresso creations, meticulously prepared by master baristas.</p>
+      </div>
+
+      <div class="collection-grid">
+        <!-- Card 1 -->
+        <div class="glass-card product-card reveal">
+          <div class="product-img-wrap">
+            <img src="assets/images/ethiopian_espresso.png" alt="Ethiopian Espresso" class="product-img">
+            <span class="product-badge-tag">Bestseller</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Ethiopian Espresso</h3>
+              <span class="product-price">$6.50</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-earth-africa"></i> Yirgacheffe</span>
+              <span><i class="fa-solid fa-fire"></i> Medium Roast</span>
+            </div>
+            <p class="product-desc">Vibrant jasmine floral notes, bergamot citrus undertones, and a velvety cocoa finish.</p>
+
+            <div class="roast-level-wrap">
+              <div class="roast-label">
+                <span>Roast Profile</span>
+                <span>Medium (65%)</span>
+              </div>
+              <div class="roast-meter-bar">
+                <div class="roast-meter-fill" style="width: 65%;"></div>
+              </div>
+            </div>
+
+            <button class="btn-primary add-to-cart-btn" data-id="ethiopian-espresso" data-name="Ethiopian Espresso" data-price="6.50" data-img="assets/images/ethiopian_espresso.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card product-card reveal">
+          <div class="product-img-wrap">
+            <img src="assets/images/cold_brew_reserve.png" alt="Cold Brew Reserve" class="product-img">
+            <span class="product-badge-tag">Reserve</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Cold Brew Reserve</h3>
+              <span class="product-price">$7.50</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-earth-americas"></i> Panama Geisha</span>
+              <span><i class="fa-solid fa-snowflake"></i> 24h Steep</span>
+            </div>
+            <p class="product-desc">Steeped in cold mountain spring water for 24 hours, infused with Madagascar vanilla bean.</p>
+
+            <div class="roast-level-wrap">
+              <div class="roast-label">
+                <span>Roast Profile</span>
+                <span>Smooth Dark (80%)</span>
+              </div>
+              <div class="roast-meter-bar">
+                <div class="roast-meter-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <button class="btn-primary add-to-cart-btn" data-id="cold-brew-reserve" data-name="Cold Brew Reserve" data-price="7.50" data-img="assets/images/cold_brew_reserve.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card product-card reveal">
+          <div class="product-img-wrap">
+            <img src="assets/images/ethiopian_espresso.png" alt="Colombian Dark Roast" class="product-img">
+            <span class="product-badge-tag">Artisan</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header-row">
+              <h3 class="product-title">Colombian Dark Roast</h3>
+              <span class="product-price">$6.00</span>
+            </div>
+            <div class="product-meta-row">
+              <span><i class="fa-solid fa-earth-americas"></i> Huila Valley</span>
+              <span><i class="fa-solid fa-fire"></i> Dark Roast</span>
+            </div>
+            <p class="product-desc">Bold dark roasted body featuring hints of toasted walnut, dark caramel, and smoky molasses.</p>
+
+            <div class="roast-level-wrap">
+              <div class="roast-label">
+                <span>Roast Profile</span>
+                <span>Deep Dark (92%)</span>
+              </div>
+              <div class="roast-meter-bar">
+                <div class="roast-meter-fill" style="width: 92%;"></div>
+              </div>
+            </div>
+
+            <button class="btn-primary add-to-cart-btn" data-id="colombian-dark" data-name="Colombian Dark Roast" data-price="6.00" data-img="assets/images/ethiopian_espresso.png" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Brewing Experience Process Journey -->
+  <section class="section-padding" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Artisan Craftsmanship</span>
+        <h2 class="section-title">The Farm-To-Cup Journey</h2>
+        <p class="section-description">Every sip is the culmination of meticulous care, science, and passion.</p>
+      </div>
+
+      <div class="brewing-steps-container">
+        <div class="step-card reveal">
+          <div class="step-icon-box"><i class="fa-solid fa-seedling"></i></div>
+          <div class="step-number">STEP 01</div>
+          <h3 class="step-title">Coffee Farm</h3>
+          <p class="step-desc">Handpicked red cherries from high-altitude volcanic soils.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <div class="step-icon-box"><i class="fa-solid fa-fire-burner"></i></div>
+          <div class="step-number">STEP 02</div>
+          <h3 class="step-title">Roasting</h3>
+          <p class="step-desc">Custom thermal profiles to unlock complex origin aromatics.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <div class="step-icon-box"><i class="fa-solid fa-gears"></i></div>
+          <div class="step-number">STEP 03</div>
+          <h3 class="step-title">Grinding</h3>
+          <p class="step-desc">Micron-precise burr grinding for perfect extraction balance.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <div class="step-icon-box"><i class="fa-solid fa-temperature-three-quarters"></i></div>
+          <div class="step-number">STEP 04</div>
+          <h3 class="step-title">Brewing</h3>
+          <p class="step-desc">Controlled 93°C pressure extraction for optimum body.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <div class="step-icon-box"><i class="fa-solid fa-mug-hot"></i></div>
+          <div class="step-number">STEP 05</div>
+          <h3 class="step-title">Your Cup</h3>
+          <p class="step-desc">Served fresh in ceramic vessels at ideal temperature.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive AI Coffee Sommelier Section -->
+  <section class="container" id="ai-sommelier">
+    <div class="sommelier-section reveal">
+      <div class="sommelier-grid">
+        <div>
+          <span class="section-subtitle" style="color: var(--color-gold-light);">Personalized Experience</span>
+          <h2 class="section-title" style="color: var(--color-cream);">AI Coffee Sommelier</h2>
+          <p style="color: rgba(248, 244, 236, 0.8); font-size: 1.05rem; margin-bottom: 24px;">
+            Answer 3 quick preference questions to find your custom flavor match crafted for your mood.
+          </p>
+          <div class="quiz-step-title">Choose your roast preference:</div>
+          <div class="quiz-options" data-category="roast">
+            <button class="quiz-option-btn" data-value="light">Light & Floral</button>
+            <button class="quiz-option-btn selected" data-value="medium">Medium & Nutty</button>
+            <button class="quiz-option-btn" data-value="dark">Dark & Intense</button>
+          </div>
+
+          <div class="quiz-step-title">Temperature preference:</div>
+          <div class="quiz-options" data-category="temp">
+            <button class="quiz-option-btn selected" data-value="hot">Steaming Hot</button>
+            <button class="quiz-option-btn" data-value="cold">Iced & Refreshing</button>
+          </div>
+        </div>
+
+        <div class="sommelier-quiz-box">
+          <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 16px; color: var(--color-gold-light);">Recommended Drink</h3>
+          <div id="sommelier-result" class="quiz-result-box active">
+            <!-- Dynamic Result Populated via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why BrewVerse Grid -->
+  <section class="section-padding" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Uncompromising Quality</span>
+        <h2 class="section-title">Why BrewVerse?</h2>
+        <p class="section-description">We elevate coffee making into an art form.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="glass-card feature-box reveal">
+          <div class="feature-box-icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3 class="feature-box-title">100% Arabica Beans</h3>
+          <p class="feature-box-desc">Strictly Specialty Grade Arabica rated 85+ by international coffee Q-graders.</p>
+        </div>
+
+        <div class="glass-card feature-box reveal">
+          <div class="feature-box-icon"><i class="fa-solid fa-handshake-simple"></i></div>
+          <h3 class="feature-box-title">Ethical Sourcing</h3>
+          <p class="feature-box-desc">Direct trade paying 40% above fair market values to farming families.</p>
+        </div>
+
+        <div class="glass-card feature-box reveal">
+          <div class="feature-box-icon"><i class="fa-solid fa-user-ninja"></i></div>
+          <h3 class="feature-box-title">Master Baristas</h3>
+          <p class="feature-box-desc">Trained under World Barista Champions with precise pour technique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Subscriptions Section -->
+  <section class="section-padding" id="subscriptions" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Freshly Roasted To Your Door</span>
+        <h2 class="section-title">Coffee Subscriptions</h2>
+        <p class="section-description">Select your delivery frequency and receive fresh, micro-lot coffee beans directly to your home.</p>
+      </div>
+
+      <div class="sub-grid">
+        <div class="glass-card pricing-card reveal">
+          <h3 class="pricing-title">Explorer Club</h3>
+          <div class="pricing-price">$29 <span>/ month</span></div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> 1x 250g Single Origin Bag</li>
+            <li><i class="fa-solid fa-check"></i> Tasting Notes Booklet</li>
+            <li><i class="fa-solid fa-check"></i> Free Nationwide Shipping</li>
+          </ul>
+          <a href="reservation.html" class="btn-secondary" style="text-align: center; justify-content: center;">Subscribe Now</a>
+        </div>
+
+        <div class="glass-card pricing-card featured reveal">
+          <div class="featured-ribbon">Most Popular</div>
+          <h3 class="pricing-title">Connoisseur Reserve</h3>
+          <div class="pricing-price">$49 <span>/ month</span></div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> 2x 250g Limited Micro-Lots</li>
+            <li><i class="fa-solid fa-check"></i> Exclusive Cold Brew Concentrate</li>
+            <li><i class="fa-solid fa-check"></i> Priority Barista Tasting Access</li>
+            <li><i class="fa-solid fa-check"></i> Complimentary Artisan Ceramic Mug</li>
+          </ul>
+          <a href="reservation.html" class="btn-primary" style="text-align: center; justify-content: center;">Subscribe Now</a>
+        </div>
+
+        <div class="glass-card pricing-card reveal">
+          <h3 class="pricing-title">Office & Lounge</h3>
+          <div class="pricing-price">$99 <span>/ month</span></div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> 4x 1kg Bulk Whole Beans</li>
+            <li><i class="fa-solid fa-check"></i> Weekly Fresh Roasts</li>
+            <li><i class="fa-solid fa-check"></i> Commercial Equipment Support</li>
+          </ul>
+          <a href="contact.html" class="btn-secondary" style="text-align: center; justify-content: center;">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Customer Reviews Carousel -->
+  <section class="section-padding" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">What Coffee Lovers Say</h2>
+      </div>
+
+      <div class="swiper reviews-swiper reveal">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide glass-card" style="padding: 32px; border-radius: var(--radius-md);">
+            <div style="color: var(--color-gold); font-size: 1.1rem; margin-bottom: 12px;">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p style="font-style: italic; color: var(--text-secondary); margin-bottom: 20px;">
+              "The Ethiopian Espresso at BrewVerse redefined my coffee standard. The atmosphere feels like an ultra-luxury lounge in Tokyo or Milan."
+            </p>
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 46px; height: 46px; border-radius: 50%; background: var(--color-gold); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--color-espresso);">EL</div>
+              <div>
+                <h4 style="font-size: 1rem; font-family: var(--font-serif);">Elena Rostova</h4>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Interior Designer, Zurich</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide glass-card" style="padding: 32px; border-radius: var(--radius-md);">
+            <div style="color: var(--color-gold); font-size: 1.1rem; margin-bottom: 12px;">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p style="font-style: italic; color: var(--text-secondary); margin-bottom: 20px;">
+              "The Cold Brew Reserve with Madagascar vanilla bean is unbelievable. Best coffee subscription service I have ever tried."
+            </p>
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 46px; height: 46px; border-radius: 50%; background: var(--color-gold-dark); display: flex; align-items: center; justify-content: center; font-weight: 700; color: #FFF;">MK</div>
+              <div>
+                <h4 style="font-size: 1rem; font-family: var(--font-serif);">Marcus Vance</h4>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Tech Founder, London</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination" style="position: relative; margin-top: 24px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Instagram Gallery -->
+  <section class="section-padding" id="gallery" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">@BrewVerse.Coffee</span>
+        <h2 class="section-title">Follow Our Journey</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="assets/images/hero_bg.png" alt="BrewVerse Instagram"><div class="gallery-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+        <div class="gallery-item reveal"><img src="assets/images/ethiopian_espresso.png" alt="BrewVerse Instagram"><div class="gallery-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+        <div class="gallery-item reveal"><img src="assets/images/cold_brew_reserve.png" alt="BrewVerse Instagram"><div class="gallery-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+        <div class="gallery-item reveal"><img src="assets/images/cafe_interior.png" alt="BrewVerse Instagram"><div class="gallery-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Table Reservation Banner -->
+  <section class="section-padding" id="reservation-banner">
+    <div class="container">
+      <div class="glass-card reveal" style="padding: 60px; text-align: center; background: linear-gradient(135deg, var(--bg-card), var(--bg-dark-accent)); border: 1px solid var(--border-color-gold);">
+        <span class="section-subtitle">Immersive Tasting</span>
+        <h2 class="section-title" style="margin-bottom: 16px;">Reserve A Table In Our Private Lounge</h2>
+        <p class="section-description" style="max-width: 600px; margin: 0 auto 30px auto;">Experience exclusive barista pour-over demonstrations, custom bean flights, and curated pastry pairings.</p>
+        <a href="reservation.html" class="btn-primary" id="home-reserve-cta">
+          <span>Book A Reservation</span>
+          <i class="fa-solid fa-calendar-check"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Lightbox Gallery Modal Container -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <div class="lightbox-close" id="lightbox-close">&times;</div>
+    <img src="" alt="Enlarged View" class="lightbox-content" id="lightbox-img">
+  </div>
+
+  <!-- 12. Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Coffee Order</h3>
+      <button class="cart-close-btn" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items-body" id="cart-items-body">
+      <!-- Items dynamically populated via cart.js -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="alert('Thank you for ordering with BrewVerse!')">
+        Checkout Order
+      </button>
+    </div>
+  </aside>
+
+  <!-- 13. Elegant Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: var(--color-cream);">
+            <i class="fa-solid fa-mug-hot"></i>
+            <span>BrewVerse</span>
+          </a>
+          <p>Where passion meets precision. Dedicated to crafting luxury coffee experiences for connoisseurs worldwide.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Interactive Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Experience</h4>
+          <ul class="footer-links">
+            <li><a href="reservation.html">Table Booking</a></li>
+            <li><a href="index.html#subscriptions">Subscriptions</a></li>
+            <li><a href="contact.html">Private Events</a></li>
+            <li><a href="contact.html">Contact & Location</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Newsletter</h4>
+          <p style="font-size: 0.85rem; color: rgba(248,244,236,0.7);">Join our inner circle for micro-lot release notifications & VIP tasting invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to BrewVerse Insider!');">
+            <input type="email" placeholder="Enter your email..." required class="newsletter-input">
+            <button type="submit" class="btn-primary" style="padding: 12px 20px;"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrewVerse Coffee Roasters. All rights reserved. Designed with luxury UI principles.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- External Script CDNs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <!-- Project Scripts -->
+  <script src="js/darkmode.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

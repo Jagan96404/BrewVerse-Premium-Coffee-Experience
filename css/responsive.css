@@ -1,0 +1,117 @@
+/* BrewVerse Responsive Breakpoints */
+
+/* Desktop & Large Screens */
+@media (max-width: 1200px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .brewing-steps-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .brewing-steps-container::before {
+    display: none;
+  }
+}
+
+/* Tablet Screens (768px - 991px) */
+@media (max-width: 991px) {
+  .section-padding {
+    padding: 70px 0;
+  }
+
+  .story-grid,
+  .sommelier-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .why-grid,
+  .sub-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .pricing-card.featured {
+    transform: scale(1);
+  }
+}
+
+/* Mobile Screens (<768px) */
+@media (max-width: 767px) {
+  :root {
+    --navbar-height: 72px;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--navbar-height));
+    background: var(--bg-card);
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+    padding: 40px;
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all var(--transition-normal);
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+    cursor: pointer;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn-primary,
+  .hero-buttons .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .collection-grid,
+  .why-grid,
+  .sub-grid,
+  .gallery-grid,
+  .brewing-steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-badge-floating {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin-top: -30px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .custom-cursor,
+  .cursor-follower {
+    display: none !important;
+  }
+}
